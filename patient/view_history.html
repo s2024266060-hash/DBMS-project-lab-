@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient - Medical History</title>
+    <style>
+        body { background: #f1f5f9; font-family: sans-serif; padding: 40px; }
+        .ehr-panel { background: white; border-radius: 12px; padding: 30px; border-top: 5px solid #10b981; }
+        .section-tab { background: #f8fafc; border-left: 4px solid #10b981; padding: 15px; margin: 15px 0; font-weight: bold; }
+        .loader-box { border: 1px dashed #cbd5e1; padding: 30px; text-align: center; color: #94a3b8; }
+    </style>
+</head>
+<body>
+    <div class="ehr-panel">
+        <h2 style="color:#10b981">ELECTRONIC HEALTH RECORDS (EHR)</h2>
+        <div class="section-tab">Past Appointments & Diagnoses</div>
+        <div class="loader-box">Fetching Table: Appointment (Sorted: Recent First)...</div>
+        
+        <div class="section-tab">Prescriptions & Dosages</div>
+        <div class="loader-box">Fetching Tables: Prescription, Medication...</div>
+
+        <div class="section-tab">Lab Results & Abnormal Flags</div>
+        <div class="loader-box">Fetching Tables: LabResult, Test...</div>
+    </div>
+</body>
+</html>

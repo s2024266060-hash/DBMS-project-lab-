@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor - Patient Ratings</title>
+    <style>
+        body { background: #f8fafc; font-family: sans-serif; padding: 40px; background-image: linear-gradient(30deg, #e2e8f0 12%, transparent 12.5%, transparent 87%, #e2e8f0 87.5%, #e2e8f0), linear-gradient(60deg, #cbd5e1 25%, transparent 25.5%, transparent 75%, #cbd5e1 75%, #cbd5e1); background-size: 40px 70px; }
+        .stat-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-bottom: 30px; }
+        .stat-card { background: white; padding: 20px; border-radius: 10px; text-align: center; border-bottom: 4px solid #fbbf24; }
+        .feedback-list { background: white; padding: 30px; border-radius: 12px; }
+    </style>
+</head>
+<body>
+    <h2 style="color: #1e293b;">FEEDBACK & PERFORMANCE ANALYTICS</h2>
+    <div class="stat-grid">
+        <div class="stat-card"><h3>4.8/5</h3><p>Average Rating [cite: 595]</p></div>
+        <div class="stat-card"><h3>102</h3><p>Total Feedbacks [cite: 596]</p></div>
+        <div class="stat-card"><h3>92%</h3><p>Positive Sentiment [cite: 600]</p></div>
+    </div>
+    <div class="feedback-list">
+        <h3>Recent Comments</h3>
+        <div style="border: 1px dashed #cbd5e1; padding: 40px; text-align: center; color: #94a3b8;">
+            [ Patient Name | Date | Doctor Rating (1-5) | Comments ]<br><br>
+            Fetching Table: Feedback... (Pending Integration)
+        </div>
+    </div>
+</body>
+</html>

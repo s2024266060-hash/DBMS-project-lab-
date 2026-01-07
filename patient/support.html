@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeo Health - Support Center</title>
+    <style>
+        /* Internal CSS for simplicity and consistency */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .header {
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #a855f7;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Support Grid Layout */
+        .support-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-top: 5px solid #a855f7;
+        }
+
+        h2 {
+            color: #4a4a4a;
+            margin-bottom: 20px;
+            font-size: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Form Styling */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fafafa;
+            font-size: 14px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        .submit-btn {
+            background: #a855f7;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #8b3fd6;
+        }
+
+        /* Contact Info Column */
+        .info-card {
+            background: #fdf2ff;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #e9d5ff;
+        }
+
+        .info-item {
+            margin-bottom: 20px;
+        }
+
+        .info-item h4 {
+            color: #a855f7;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .info-item p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Ticket History Table Section */
+        .history-section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .loader-box {
+            border: 2px dashed #e2e8f0;
+            padding: 60px;
+            text-align: center;
+            color: #94a3b8;
+            font-style: italic;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .status-badge {
+            font-size: 11px;
+            background: #eee;
+            padding: 2px 8px;
+            border-radius: 10px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 style="font-size: 24px;">Support Center</h1>
+                <p style="color: #888; font-size: 14px;">How can we help you today?</p>
+            </div>
+            <a href="dashboard.html" class="back-link">← Return to Dashboard</a>
+        </div>
+
+        <div class="support-grid">
+            <div class="card">
+                <h2>Open a Support Ticket</h2>
+                <form>
+                    <div class="form-group">
+                        <label>Issue Category</label>
+                        <select>
+                            <option>Technical Issue (Website/Login)</option>
+                            <option>Medical Records Query</option>
+                            <option>Billing & Payments</option>
+                            <option>Appointment Scheduling</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="Brief summary of the issue">
+                    </div>
+                    <div class="form-group">
+                        <label>Description</label>
+                        <textarea placeholder="Please provide details so we can help you faster..."></textarea>
+                    </div>
+                    <button type="button" class="submit-btn">Submit Ticket</button>
+                </form>
+            </div>
+
+            <div class="info-card">
+                <h2>Quick Help</h2>
+                <div class="info-item">
+                    <h4>Email Support</h4>
+                    <p>support@jeohealth.com</p>
+                </div>
+                <div class="info-item">
+                    <h4>Helpline</h4>
+                    <p>+1 (800) 123-4567</p>
+                </div>
+                <div class="info-item">
+                    <h4>Emergency</h4>
+                    <p>If this is a medical emergency, please call 911 or visit the nearest ER immediately.</p>
+                </div>
+                <hr style="border: 0; border-top: 1px solid #e9d5ff; margin: 20px 0;">
+                <p style="font-size: 12px; color: #9d7bb0; line-height: 1.4;">
+                    Tickets are typically responded to within 24 hours.
+                </p>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h2 style="font-size: 18px;">My Recent Tickets</h2>
+            <div class="loader-box">
+                [ Ticket ID | Date | Subject | Category | Status ]<br><br>
+                Database Table Loader (Pending Integration)
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

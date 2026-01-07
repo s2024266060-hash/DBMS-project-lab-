@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - Jeo Health</title>
+    <link rel="stylesheet" href="Dstyle_dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="Gemini_Generated_Image_itt8v4itt8v4itt8.png" alt="Logo">
+                <p>Doctor PANEL</p>
+            </div>
+            <ul class="nav-list">
+                <li class="nav-item active">🏠 Dashboard</li>
+                <a href="../JeoMedical_system_path.html" style="text-decoration:none;">
+                    <li class="nav-item logout">🔒 Secure Logout</li>
+                </a>
+            </ul>
+        </aside>
+
+        <main class="main-content" id="main-content">
+            <header class="top-bar">
+                <div class="menu-toggle" onclick="toggleSidebar()">☰ <span>Medical Management</span></div>
+                <div class="doctor-info">
+                    <span class="status-badge">Active</span>
+                    <span class="doctor-name">Welcome, Dr. [Name]</span>
+                </div>
+            </header>
+
+            <div class="card-grid">
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">📅</div>
+                        <h3>SCHEDULE & CLINIC</h3>
+                        <div class="btn-group">
+                            <a href="view_schedule.html" class="service-btn">🕒 View Appointment Schedule</a>
+                            <a href="manage_availability.html" class="service-btn">⚙️ Manage Availability</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar indigo-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">🩺</div>
+                        <h3>PATIENT CARE</h3>
+                        <div class="btn-group">
+                            <a href="search_patient.html" class="service-btn">🔍 Search Patient</a>
+                            <a href="view_ehr.html" class="service-btn">📜 View Patient EHR</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar blue-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">💊</div>
+                        <h3>PHARMACY REQUESTS</h3>
+                        <div class="btn-group">
+                            <a href="pending_refills.html" class="service-btn">⏳ Pending Refill Requests</a>
+                            <a href="refill_history.html" class="service-btn">✅ Approved Refills</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar red-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">🏆</div>
+                        <h3>PROFILE & FEEDBACK</h3>
+                        <div class="btn-group">
+                            <a href="update_profile.html" class="service-btn">📝 Update Expertise Profile</a>
+                            <a href="view_feedback.html" class="service-btn">⭐ View Patient Ratings</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar gold-grad"></div>
+                </div>
+            </div>
+
+            
+        </main>
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('collapsed');
+            document.getElementById('main-content').classList.toggle('expanded');
+        }
+    </script>
+</body>
+</html>

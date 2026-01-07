@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor - Refill Requests</title>
+    <style>
+        body { background: #f8fafc; font-family: sans-serif; padding: 40px; background-image: linear-gradient(30deg, #e2e8f0 12%, transparent 12.5%, transparent 87%, #e2e8f0 87.5%, #e2e8f0), linear-gradient(60deg, #cbd5e1 25%, transparent 25.5%, transparent 75%, #cbd5e1 75%, #cbd5e1); background-size: 40px 70px; }
+        .req-card { background: white; border-radius: 12px; padding: 30px; border-left: 8px solid #f43f5e; }
+        .loader-box { border: 1px dashed #f43f5e; padding: 60px; text-align: center; color: #94a3b8; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="req-card">
+        <h2>PENDING REFILL AUTHORIZATIONS</h2>
+        <p>Review patient requests for medication extensions.</p>
+        <div class="loader-box">
+            [ Patient Name | Medication | Original Date | Request Date ]<br><br>
+            Fetching Table: RefillRequest (Status: "Pending")
+        </div>
+    </div>
+</body>
+</html>

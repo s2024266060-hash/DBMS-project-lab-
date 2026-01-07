@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient - Bills & Payments</title>
+    <style>
+        body { background: #f1f5f9; font-family: sans-serif; padding: 40px; }
+        .billing-panel { background: white; border-radius: 12px; padding: 30px; border-top: 5px solid #f43f5e; max-width: 900px; margin: auto; }
+        .summary-box { background: #fff1f2; padding: 20px; border-radius: 8px; margin-top: 25px; text-align: right; }
+        .loader-box { border: 1px dashed #fca5a5; padding: 40px; text-align: center; color: #94a3b8; }
+    </style>
+</head>
+<body>
+    <div class="billing-panel">
+        <h2 style="color:#f43f5e">MEDICAL BILLING LEDGER</h2>
+        <div class="loader-box">
+            [ Service Name | Date | Base Price | Tax | Total ]<br>
+            [ Room Charges | Days | Rate | Total ]<br>
+            [ Test Fees | Test Name | Cost ]
+        </div>
+        <div class="summary-box">
+            <p>Subtotal: $0.00</p>
+            <p>Deposits Applied: -$0.00</p>
+            <p>Insurance Coverage: -$0.00</p>
+            <h3 style="color:#e11d48">Final Balance Due: $0.00</h3>
+            <button style="background:#e11d48; color:white; border:none; padding:10px 30px; border-radius:6px; cursor:pointer;">Pay Now</button>
+        </div>
+    </div>
+</body>
+</html>

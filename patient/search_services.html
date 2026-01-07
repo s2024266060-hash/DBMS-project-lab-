@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient - Search Services</title>
+    <style>
+        body { background: #f1f5f9; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 40px; color: #1e293b; }
+        .search-container { background: white; border-radius: 12px; padding: 30px; border-top: 5px solid #3b82f6; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .input-group { display: flex; gap: 15px; margin-bottom: 25px; }
+        input { flex: 1; padding: 12px; border: 1px solid #e2e8f0; border-radius: 6px; }
+        .loader-box { border: 2px dashed #cbd5e1; padding: 50px; text-align: center; color: #64748b; font-style: italic; border-radius: 8px; }
+        h2 { color: #3b82f6; margin-top: 0; }
+    </style>
+</head>
+<body>
+    <div class="search-container">
+        <h2>SEARCH MEDICAL SERVICES</h2>
+        <div class="input-group">
+            <input type="text" placeholder="Search Service (e.g., Heart Check-up)">
+            <input type="text" placeholder="Specialization">
+            <input type="text" placeholder="Doctor Name">
+            <button style="background: #3b82f6; color: white; border: none; padding: 0 25px; border-radius: 6px; cursor: pointer;">Search</button>
+        </div>
+        <div class="loader-box">
+            [ Service Name | Category | Base Price | Required Tests | Associated Doctors ]<br><br>
+            Database Table Loader (Pending Integration)
+        </div>
+    </div>
+</body>
+</html>

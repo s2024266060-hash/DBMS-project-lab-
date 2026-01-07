@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Command Center - Jeo Health</title>
+    <link rel="stylesheet" href="Astyle_dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+       <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="Gemini_Generated_Image_itt8v4itt8v4itt8.png" alt="Logo">
+                <p>ADMIN PANEL</p>
+            </div>
+            <ul class="nav-list">
+                <li class="nav-item active">🏠 Dashboard</li>
+                <a href="../JeoMedical_system_path.html" style="text-decoration:none;">
+                    <li class="nav-item logout">🔒 Secure Logout</li>
+                </a>
+            </ul>
+        </aside>
+        <main class="main-content" id="main-content">
+            <header class="top-bar">
+                <div class="menu-toggle" onclick="toggleSidebar()">☰ <span>System Administration</span></div>
+                <div class="admin-status">
+                    <span class="pulse-indicator"></span>
+                    <span class="status-text">Server: Online</span>
+                </div>
+            </header>
+
+            <div class="card-grid">
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">👥</div>
+                        <h3>PERSONNEL & STAFF</h3>
+                        <div class="btn-group">
+                            <a href="assign_crew.html" class="service-btn">👷 Assign Crew Members</a>
+                            <a href="manage_doctors.html" class="service-btn">🩺 Doctor Directories</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar slate-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">🏗️</div>
+                        <h3>FACILITY & INVENTORY</h3>
+                        <div class="btn-group">
+                            <a href="room_capacity.html" class="service-btn">🏨 Update Room Capacity</a>
+                            <a href="maintenance.html" class="service-btn">🔧 Equipment Maintenance</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar steel-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">💳</div>
+                        <h3>FINANCIAL CONTROL</h3>
+                        <div class="btn-group">
+                            <a href="claim_tracking.html" class="service-btn">🛡️ Insurance Claim Tracking</a>
+                            <a href="revenue_reports.html" class="service-btn">📈 Revenue Reports</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar charcoal-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">📋</div>
+                        <h3>SYSTEM OVERSIGHT</h3>
+                        <div class="btn-group">
+                            <a href="view_all_feedback.html" class="service-btn">⭐ Review All Feedback</a>
+                            <a href="audit_logs.html" class="service-btn">🔍 Access Audit Logs</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar dark-grad"></div>
+                </div>
+            </div>
+
+            <div class="data-preview-section">
+                <div class="preview-header">Active Insurance Claims (Pending Approval)</div>
+                <div class="preview-placeholder">Database Table Loader (Pending Integration)</div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('collapsed');
+            document.getElementById('main-content').classList.toggle('expanded');
+        }
+    </script>
+</body>
+</html>

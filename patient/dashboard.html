@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeo Health - Interactive Dashboard</title>
+    <link rel="stylesheet" href="Pstyle_dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="Gemini_Generated_Image_itt8v4itt8v4itt8.png" alt="Logo">
+                <p>Patient PANEL</p>
+            </div>
+            <ul class="nav-list">
+                <li class="nav-item active">🏠 Dashboard</li>
+                <a href="../JeoMedical_system_path.html" style="text-decoration:none;">
+                    <li class="nav-item logout">🔒 Secure Logout</li>
+                </a>
+            </ul>
+        </aside>
+
+        <main class="main-content" id="main-content">
+            <header class="top-bar">
+                <div class="menu-toggle" onclick="toggleSidebar()">☰ <span>Dashboard</span></div>
+                <div class="profile-icons">🔔 👤</div>
+            </header>
+
+            <div class="card-grid">
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">🏥</div>
+                        <h3>MEDICAL SERVICES</h3>
+                        <div class="btn-group">
+                            <a href="search_services.html" class="service-btn">🔍 Search Medical Services</a>
+                            <a href="book_appointment.html" class="service-btn">📅 Book Appointment</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar blue-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">📋</div>
+                        <h3>HEALTH RECORDS</h3>
+                        <div class="btn-group">
+                            <a href="view_history.html" class="service-btn">📂 View Medical History</a>
+                            <a href="refill_request.html" class="service-btn">💊 Prescription Refills</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar green-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">💸</div>
+                        <h3>FINANCE & CLAIMS</h3>
+                        <div class="btn-group">
+                            <a href="view_insurance.html" class="service-btn">🛡️ View Insurance Claims</a>
+                            <a href="bills_payments.html" class="service-btn">🧾 Bills & Payments</a>
+                            <a href="make_deposit.html" class="service-btn">💰 Pre-Admission Deposit</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar orange-grad"></div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="card-inner">
+                        <div class="card-icon">💬</div>
+                        <h3>RESOURCES</h3>
+                        <div class="btn-group">
+                            <a href="submit_feedback.html" class="service-btn">⭐ Submit Feedback</a>
+                            <a href="support.html" class="service-btn">❓ Support Center</a>
+                        </div>
+                    </div>
+                    <div class="gradient-bar purple-grad"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('collapsed');
+            document.getElementById('main-content').classList.toggle('expanded');
+        }
+    </script>
+</body>
+</html>

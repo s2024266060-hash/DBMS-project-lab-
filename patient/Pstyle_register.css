@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0; /* Extra space for longer form */
+}
+
+/* CALMING MESH GRADIENT PATTERN */
+.bg-pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-color: #e0f2fe;
+    background-image: 
+        radial-gradient(at 0% 0%, hsla(152,65%,85%,1) 0, transparent 50%), 
+        radial-gradient(at 50% 0%, hsla(189,84%,90%,1) 0, transparent 50%), 
+        radial-gradient(at 100% 0%, hsla(152,70%,88%,1) 0, transparent 50%);
+}
+
+.registration-wrapper {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+.registration-card {
+    background: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* Green Top Accent */
+.top-line {
+    height: 5px;
+    background-color: #54b98a;
+}
+
+.card-content {
+    padding: 35px 30px;
+    text-align: center;
+}
+
+.logo-container img {
+    width: 80px;
+    mix-blend-mode: multiply;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #2d3748;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* Input Styles */
+.input-field {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background: #f9fafb;
+}
+
+.field-icon {
+    padding: 10px 12px;
+    color: #9ca3af;
+    border-right: 1px solid #d1d5db;
+    min-width: 45px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    color: #374151;
+}
+
+/* Registration Button (Static) */
+.register-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #004a99; /* Professional Blue */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.register-btn:hover {
+    background-color: #003366;
+}
+
+.form-footer {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.form-footer a {
+    text-decoration: none;
+    color: #004a99;
+    font-weight: bold;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}

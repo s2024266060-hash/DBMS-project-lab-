@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Assign Crew</title>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Segoe UI', sans-serif; 
+               background-image: linear-gradient(#1e293b 1px, transparent 1px), linear-gradient(90deg, #1e293b 1px, transparent 1px);
+               background-size: 30px 30px; margin: 0; padding: 40px; }
+        .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #334155; padding-bottom: 20px; }
+        .back-btn { color: #38bdf8; text-decoration: none; font-weight: bold; }
+        .table-container { background: rgba(15, 23, 42, 0.9); border: 1px solid #334155; border-radius: 8px; padding: 30px; margin-top: 30px; }
+        .loader-box { border: 1px dashed #334155; padding: 60px; text-align: center; color: #475569; font-style: italic; }
+        h2 { color: #38bdf8; letter-spacing: 1px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+        <div>Server Status: <span style="color:#22c55e">● Online</span></div>
+    </div>
+    <h2>STAFF ASSIGNMENT SYSTEM</h2>
+    <p>Manage Nurse and Staff shifts for specific Rooms/Patients[cite: 695].</p>
+    
+    <div class="table-container">
+        <h3 style="color:#94a3b8">Active Assignments List</h3>
+        <div class="loader-box">
+            [Staff ID | Staff Name | Specialization | Room ID | Shift Timing]<br><br>
+            Database Table Loader (Pending Integration)
+        </div>
+    </div>
+</body>
+</html>

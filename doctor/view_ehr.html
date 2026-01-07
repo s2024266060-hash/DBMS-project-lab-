@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor - View EHR</title>
+    <style>
+        body { background: #f8fafc; font-family: sans-serif; padding: 40px; background-image: linear-gradient(30deg, #e2e8f0 12%, transparent 12.5%, transparent 87%, #e2e8f0 87.5%, #e2e8f0), linear-gradient(60deg, #cbd5e1 25%, transparent 25.5%, transparent 75%, #cbd5e1 75%, #cbd5e1); background-size: 40px 70px; }
+        .ehr-container { background: white; border-radius: 12px; padding: 30px; border-left: 8px solid #06b6d4; }
+        .section-header { background: #f1f5f9; padding: 10px 20px; border-radius: 5px; margin-top: 20px; font-weight: bold; color: #475569; }
+        .loader-box { border: 1px dashed #cbd5e1; padding: 30px; text-align: center; color: #94a3b8; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="ehr-container">
+        <h2>ELECTRONIC HEALTH RECORD (EHR)</h2>
+        <p>Viewing Record for: [Selected Patient]</p>
+        
+        <div class="section-header">Past Diagnoses & History</div>
+        <div class="loader-box">Database Table Loader (Pending Integration)</div>
+
+        <div class="section-header">Current Medications & Prescriptions</div>
+        <div class="loader-box">Table: Medication Join Table: Prescription...</div>
+
+        <div class="section-header">Laboratory Test Results</div>
+        <div class="loader-box">Table: LabResult (IsAbnormal Flag Check)...</div>
+    </div>
+</body>
+</html>
